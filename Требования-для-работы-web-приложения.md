@@ -1,4 +1,4 @@
-По данным самые распространенные браузеры: https://radar.yandex.ru/browsers?selected_rows=Ct58LP, и наиболее часто используемые разрешения: https://gs.statcounter.com/screen-resolution-stats.
+По данным самые распространенные браузеры: https://radar.yandex.ru/browsers?selected_rows=Ct58LP, и наиболее часто используемые разрешения(взяли три разных размера для большего покрытия): https://gs.statcounter.com/screen-resolution-stats.
 
 | Браузеры | Разрешения |
 | ------------- | ------------- |
