@@ -1,5 +1,7 @@
+По данным самые распространенные браузеры: https://radar.yandex.ru/browsers?selected_rows=Ct58LP, и наиболее часто используемые разрешения: https://gs.statcounter.com/screen-resolution-stats.
 
 | Браузеры | Разрешения |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Google Chrome  | 1920 × 1080  |
+| Safari  | 1280 × 720  |
+| Яндекс.Браузер  | 360 × 800  |
